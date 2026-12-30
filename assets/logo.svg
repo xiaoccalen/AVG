@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="48%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="56" fill="url(#bg)"/>
+  <rect x="14" y="14" width="228" height="228" rx="52" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3"/>
+  <path d="M26 66 C26 36 46 22 76 22 L180 22 C210 22 230 36 230 66 L230 112 C180 132 76 132 26 112 Z" fill="url(#shine)"/>
+  <!-- Geometric dual-orbit ring -->
+  <circle cx="128" cy="126" r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="4" stroke-dasharray="14 10"/>
+  <!-- Stylized A / dual-agent prism -->
+  <path d="M128 52 L192 184 L162 184 L147 151 L109 151 L94 184 L64 184 Z M128 96 L116 127 L140 127 Z" fill="url(#bolt)"/>
+  <!-- Luminous dual-agent nodes -->
+  <circle cx="128" cy="52" r="9" fill="#38bdf8"/>
+  <circle cx="80" cy="184" r="7" fill="#a78bfa"/>
+  <circle cx="176" cy="184" r="7" fill="#34d399"/>
+</svg>
